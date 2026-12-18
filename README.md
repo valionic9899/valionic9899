@@ -1,3 +1,6 @@
+<img width="1280" height="400" alt="my banner 2" src="https://github.com/user-attachments/assets/83f87917-e72b-45d2-b337-414d090ee140" />
+
+
 ## Hi there 👋
 
 <!--
