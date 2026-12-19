@@ -16,7 +16,7 @@ Explore my sql and python case studies in my [Portfolio](https://github.com/vali
 
 
 ### Connect with me
-* [LinkedIn](www.linkedin.com/in/nicodemusvaldez)
+* [LinkedIn](https://www.linkedin.com/in/nicodemusvaldez)
 * [Kaggle](https://www.kaggle.com/nicodemusvaldez)
 
 
